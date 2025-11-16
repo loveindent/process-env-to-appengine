@@ -31,6 +31,6 @@
   "homepage": "https://github.com/loveindent/config-to-appengine#readme",
   "dependencies": {
     "commander": "^4.0.1",
-    "js-yaml": "^3.13.1"
+    "js-yaml": "^4.1.1"
   }
 }
